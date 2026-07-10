@@ -1,5 +1,4 @@
-
->'use strict';
+'use strict';
 const axios = require('axios');
 const API_BASE = 'https://xeon-apis.onrender.com';
 const react = (sock, m, emoji) =>
