@@ -1,0 +1,61 @@
+{
+  "name": "x-megatron",
+  "version": "1.0.0",
+  "description": "A Simple WhatsApp Bot",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "pm2": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop X-MEGATRON",
+    "pm2:restart": "pm2 restart X-MEGATRON",
+    "pm2:logs": "pm2 logs X-MEGATRON",
+    "pm2:delete": "pm2 delete X-MEGATRON",
+    "pm2:save": "pm2 save"
+  },
+  "keywords": ["whatsapp", "bot", "whatsapp-bot", "baileys"],
+  "author": "COD LUCAS",
+  "license": "MIT",
+  "engines": { "node": ">=18.0.0" },
+  "dependencies": {
+    "@adiwajshing/keyed-db": "^0.2.4",
+    "@distube/ytdl-core": "^4.14.4",
+    "@hapi/boom": "^10.0.1",
+    "@itsliaaa/baileys": "github:itsliaaa/baileys",
+    "adm-zip": "^0.5.10",
+    "awesome-phonenumber": "^6.4.0",
+    "axios": "^1.7.9",
+    "chalk": "^4.1.2",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.6.1",
+    "express": "^5.2.1",
+    "ffmpeg-static": "^5.2.0",
+    "file-type": "^18.5.0",
+    "fluent-ffmpeg": "^2.1.3",
+    "form-data": "^4.0.0",
+    "g-i-s": "^2.1.6",
+    "google-tts-api": "^2.0.2",
+    "human-readable": "^0.2.1",
+    "image-to-pdf": "^3.0.2",
+    "jimp": "^1.6.0",
+    "moment-timezone": "^0.5.46",
+    "multer": "^2.1.1",
+    "node-fetch": "^2.7.0",
+    "node-webpmux": "^3.2.0",
+    "performance-now": "^2.1.0",
+    "pino": "^9.5.0",
+    "qrcode-terminal": "^0.12.0",
+    "simple-git": "^3.22.0",
+    "unzipper": "^0.10.14",
+    "wa-sticker-formatter": "^4.4.4",
+    "xlsx": "^0.18.5",
+    "pm2": "^6.0.8"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/COD-LUCAS/x-megatron"
+  },
+  "bugs": {
+    "url": "https://github.com/COD-LUCAS/x-megatron/issues"
+  }
+}
